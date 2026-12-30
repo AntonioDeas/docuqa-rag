@@ -1,0 +1,35 @@
+Northwind Studio — Remote Work Handbook (Sample Document)
+
+About this handbook
+Northwind Studio is a fully remote company. This handbook explains the
+policies every employee should know. It is a fictional sample document
+written for the DocuQA demo.
+
+Vacation and time off
+Full-time employees receive 20 vacation days per year, plus 10 paid sick
+days. Vacation requests of more than five consecutive days must be approved
+by your manager at least two weeks in advance. Unused vacation days do not
+roll over into the next year, so plan ahead and actually take them.
+
+Working hours
+Our core collaboration hours are 10:00 to 14:00 Eastern Time, Monday through
+Thursday. Outside those hours you may work whenever you are most productive,
+as long as deadlines are met and you attend scheduled meetings. Fridays are
+meeting-free.
+
+Equipment
+The company provides a laptop and a one-time home office stipend of $500 for
+a desk, chair, or monitor. Replacement laptops are issued every four years.
+If your equipment breaks, file a ticket with IT support and a loaner will be
+shipped within three business days.
+
+Communication
+We default to asynchronous communication. Use Slack for quick questions,
+email for formal decisions, and the project tracker for anything that needs
+a paper trail. If a thread passes fifteen messages, schedule a short video
+call instead.
+
+Expenses
+Travel for the annual company retreat is booked and paid by the operations
+team. Other work expenses under $100 can be expensed with a receipt through
+the finance portal within 30 days of purchase.
