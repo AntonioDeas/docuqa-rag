@@ -1,0 +1,6 @@
+# Optional: semantic embeddings with sentence-transformers (all-MiniLM-L6-v2).
+# Install with:  pip install -r requirements-optional.txt
+# When this package is present, DocuQA automatically uses it instead of the
+# built-in TF-IDF embedder — no code changes needed. Note: it downloads a
+# ~90 MB model and pulls in PyTorch, so it is a heavy install.
+sentence-transformers>=3.0
