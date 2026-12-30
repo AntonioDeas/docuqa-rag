@@ -1,0 +1,9 @@
+# Core dependencies — everything needed for the keyless demo and TF-IDF retrieval
+numpy>=1.26
+scikit-learn>=1.4
+pypdf>=4.0
+anthropic>=0.40
+python-dotenv>=1.0
+
+# Development / tests
+pytest>=8.0
