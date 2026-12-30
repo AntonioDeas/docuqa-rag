@@ -1,0 +1,30 @@
+Home Coffee Brewing Guide (Sample Document)
+
+A short self-written guide to making better coffee at home, written for the
+DocuQA demo.
+
+Water temperature
+For pour-over and French press, water should be between 90 and 96 degrees
+Celsius (195 to 205 degrees Fahrenheit). Boiling water scorches the grounds
+and makes the cup taste bitter, while water that is too cool under-extracts
+and tastes sour.
+
+Grind size
+Use a coarse grind for French press, a medium grind for drip machines, and a
+fine grind for espresso. Whatever the method, grind the beans just before
+brewing, because ground coffee loses aroma within about thirty minutes.
+
+Ratios
+A reliable starting ratio is 1 gram of coffee for every 16 grams of water
+(written 1:16). For a single 250 ml mug that is roughly 15 grams of coffee,
+about three tablespoons of whole beans.
+
+Pour-over technique
+Rinse the paper filter with hot water first to wash away the papery taste.
+Add the grounds, pour just enough water to wet them, and wait 30 seconds
+while the coffee blooms. Then pour the rest of the water slowly in circles.
+
+Storing beans
+Keep beans in an airtight container in a cool, dark cupboard. Do not store
+them in the fridge: coffee absorbs odours from other food, and the moisture
+speeds up staling.
